@@ -1,57 +1,68 @@
 [
   {
-    "event_name": "Thanksgiving holiday travel and family gathering period",
+    "event_name": "2026 Light Up the Night",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "location": "Hopewell, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "medium",
+    "source_url": "https://www.hopewellva.gov/calendar.aspx",
+    "notes": "City calendar lists the annual community event on December 6. Family-oriented local attendance may compete with evening bookings; event scale and hours were not available in the inspected listing."
+  },
+  {
+    "event_name": "Fort Lee Grand Illumination",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "location": "Fort Gregg-Adams (formerly Fort Lee), VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "medium",
+    "source_url": "https://lee.armymwr.com/calendar",
+    "notes": "MWR calendar describes a holiday tree illumination at 5 pm. Likely draws base families and may affect nearby evening demand and traffic; attendance scale is unreported."
+  },
+  {
+    "event_name": "Fort Gregg-Adams Jingle Jog 5K",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "location": "Fort Gregg-Adams (formerly Fort Lee), VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "low",
+    "confidence": "medium",
+    "source_url": "https://lee.armymwr.com/calendar",
+    "notes": "MWR calendar lists a holiday fun run at 9 am. Potential family and participant activity, but no evidence of unusually large attendance."
+  },
+  {
+    "event_name": "Thanksgiving holiday",
     "start_date": "2026-11-26",
     "end_date": "2026-11-29",
-    "location": "Chesterfield County / Richmond region",
+    "location": "United States; local travel and holiday period",
     "distance_context": "primary_draw",
     "expected_demand_effect": "medium",
     "confidence": "high",
-    "source_url": "https://www.chesterfield.gov/calendar.aspx",
-    "notes": "Thanksgiving falls Nov 26; Chesterfield County calendar banner confirms 2026 holiday closing. Family travel may soften local bookings while gatherings and visitors can create group demand. Traffic may rise around travel windows."
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Federal Thanksgiving holiday is November 26. Include adjacent weekend as likely family/group travel and schedule disruption window; this is a calendar signal, not a local event."
   },
   {
-    "event_name": "Thanksgiving Eve (Bucket Night) at SkyBox RVA",
-    "start_date": "2026-11-25",
-    "end_date": "2026-11-25",
-    "location": "Skybox, Richmond, VA",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "low",
-    "confidence": "medium",
-    "source_url": "https://www.eventbrite.com/d/va--richmond/events/",
-    "notes": "Eventbrite Richmond listing showed this ticketed Thanksgiving Eve event at 8:00 PM. Nightlife-focused; possible modest date-night/group demand and downtown traffic, but listing is not a dedicated event detail URL."
-  },
-  {
-    "event_name": "Krampus Ball 2026",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-05",
-    "location": "Fallout, Richmond, VA",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "low",
-    "confidence": "medium",
-    "source_url": "https://www.eventbrite.com/d/va--richmond/events/",
-    "notes": "Eventbrite Richmond listing advertised the event for Dec 5 at 8:00 PM. Adult/nightlife-oriented and likely niche; potential limited date-night demand."
-  },
-  {
-    "event_name": "Christmas holiday / school break period",
-    "start_date": "2026-12-24",
-    "end_date": "2027-01-03",
-    "location": "Chesterfield County / Richmond region",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "high",
-    "confidence": "medium",
-    "source_url": "https://www.chesterfield.gov/calendar.aspx",
-    "notes": "Holiday period likely brings a mix of visiting families and increased daytime availability, offset by travel and closures. Exact school calendars and individual venue schedules were not verified; dates frame the major holiday window rather than asserting district break dates."
-  },
-  {
-    "event_name": "New Year's Eve / New Year's Day holiday period",
-    "start_date": "2026-12-31",
-    "end_date": "2027-01-01",
-    "location": "Chesterfield County / Richmond region",
+    "event_name": "Christmas Day holiday",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "location": "United States; local holiday period",
     "distance_context": "primary_draw",
     "expected_demand_effect": "medium",
-    "confidence": "medium",
-    "source_url": "https://www.visitrichmondva.com/events/",
-    "notes": "Major annual celebration window can support date-night/group outings but also changes hours and travel patterns. Visit Richmond events page was blocked during this run; this is a holiday signal, not a claim about a specific listed event."
+    "confidence": "high",
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Federal holiday likely affects operating hours, staffing, and family schedules. Verify venue hours before forecasting demand."
+  },
+  {
+    "event_name": "New Year's Day holiday",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "location": "United States; local holiday period",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "low",
+    "confidence": "high",
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Federal holiday inside the forecast window; potential non-standard opening and staffing patterns."
   }
 ]
