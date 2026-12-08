@@ -1,68 +1,24 @@
 [
   {
-    "event_name": "2026 Light Up the Night",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "location": "Hopewell, VA",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "medium",
-    "confidence": "medium",
-    "source_url": "https://www.hopewellva.gov/calendar.aspx",
-    "notes": "City calendar lists the annual community event on December 6. Family-oriented local attendance may compete with evening bookings; event scale and hours were not available in the inspected listing."
-  },
-  {
-    "event_name": "Fort Lee Grand Illumination",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-03",
-    "location": "Fort Gregg-Adams (formerly Fort Lee), VA",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "medium",
-    "confidence": "medium",
-    "source_url": "https://lee.armymwr.com/calendar",
-    "notes": "MWR calendar describes a holiday tree illumination at 5 pm. Likely draws base families and may affect nearby evening demand and traffic; attendance scale is unreported."
-  },
-  {
-    "event_name": "Fort Gregg-Adams Jingle Jog 5K",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-05",
-    "location": "Fort Gregg-Adams (formerly Fort Lee), VA",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "low",
-    "confidence": "medium",
-    "source_url": "https://lee.armymwr.com/calendar",
-    "notes": "MWR calendar lists a holiday fun run at 9 am. Potential family and participant activity, but no evidence of unusually large attendance."
-  },
-  {
-    "event_name": "Thanksgiving holiday",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-29",
-    "location": "United States; local travel and holiday period",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "medium",
-    "confidence": "high",
-    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Federal Thanksgiving holiday is November 26. Include adjacent weekend as likely family/group travel and schedule disruption window; this is a calendar signal, not a local event."
-  },
-  {
-    "event_name": "Christmas Day holiday",
+    "event_name": "Christmas Day",
     "start_date": "2026-12-25",
     "end_date": "2026-12-25",
-    "location": "United States; local holiday period",
+    "location": "Regional holiday; Chester and Richmond area",
     "distance_context": "primary_draw",
     "expected_demand_effect": "medium",
     "confidence": "high",
-    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Federal holiday likely affects operating hours, staffing, and family schedules. Verify venue hours before forecasting demand."
+    "source_url": "https://www.hopewellva.gov/calendar.aspx",
+    "notes": "Public holiday; city calendar advertises December 23–25 holiday office closings. Family travel and closures may shift visitation and staffing; event-specific booking uplift is uncertain."
   },
   {
-    "event_name": "New Year's Day holiday",
+    "event_name": "New Year's Day",
     "start_date": "2027-01-01",
     "end_date": "2027-01-01",
-    "location": "United States; local holiday period",
+    "location": "Regional holiday; Chester and Richmond area",
     "distance_context": "primary_draw",
-    "expected_demand_effect": "low",
+    "expected_demand_effect": "medium",
     "confidence": "high",
-    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Federal holiday inside the forecast window; potential non-standard opening and staffing patterns."
+    "source_url": "https://www.timeanddate.com/holidays/us/new-year-day",
+    "notes": "Federal holiday, potentially affecting family leisure demand and staffing. Actual venue hours and local booking response not verified."
   }
 ]
