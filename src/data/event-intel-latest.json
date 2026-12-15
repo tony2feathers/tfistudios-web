@@ -3,22 +3,33 @@
     "event_name": "Christmas Day",
     "start_date": "2026-12-25",
     "end_date": "2026-12-25",
-    "location": "Regional holiday; Chester and Richmond area",
+    "location": "Regional / U.S. federal holiday",
     "distance_context": "primary_draw",
     "expected_demand_effect": "medium",
     "confidence": "high",
-    "source_url": "https://www.hopewellva.gov/calendar.aspx",
-    "notes": "Public holiday; city calendar advertises December 23–25 holiday office closings. Family travel and closures may shift visitation and staffing; event-specific booking uplift is uncertain."
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Widely observed holiday; may shift family leisure demand and operating/staff availability. Individual venue hours may vary."
   },
   {
     "event_name": "New Year's Day",
     "start_date": "2027-01-01",
     "end_date": "2027-01-01",
-    "location": "Regional holiday; Chester and Richmond area",
+    "location": "Regional / U.S. federal holiday",
     "distance_context": "primary_draw",
     "expected_demand_effect": "medium",
     "confidence": "high",
-    "source_url": "https://www.timeanddate.com/holidays/us/new-year-day",
-    "notes": "Federal holiday, potentially affecting family leisure demand and staffing. Actual venue hours and local booking response not verified."
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Widely observed holiday; may shift family/group leisure demand and staffing availability around the New Year. Individual venue hours may vary."
+  },
+  {
+    "event_name": "Martin Luther King Jr. Day",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-18",
+    "location": "Regional / U.S. federal holiday",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "low",
+    "confidence": "high",
+    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "notes": "Federal holiday; possible school and employer schedule variation. Local school closure status not independently verified."
   }
 ]
