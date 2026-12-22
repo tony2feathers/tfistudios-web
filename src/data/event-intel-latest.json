@@ -1,5 +1,16 @@
 [
   {
+    "event_name": "Chesterfield County Public Schools Winter Break",
+    "start_date": "2026-12-21",
+    "end_date": "2027-01-04",
+    "location": "Chesterfield County, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "high",
+    "confidence": "high",
+    "source_url": "https://www.oneccps.org/page/calendars",
+    "notes": "Official calendar shows winter break beginning Dec. 21, teacher workday Jan. 4, and students returning Jan. 5; family availability may be elevated through the holiday period."
+  },
+  {
     "event_name": "Christmas Day",
     "start_date": "2026-12-25",
     "end_date": "2026-12-25",
@@ -19,7 +30,73 @@
     "expected_demand_effect": "medium",
     "confidence": "high",
     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Widely observed holiday; may shift family/group leisure demand and staffing availability around the New Year. Individual venue hours may vary."
+    "notes": "Widely observed holiday during the Chesterfield school winter break; venue hours may vary."
+  },
+  {
+    "event_name": "Jerrell Steele Invitational 2027",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "location": "Henrico Sports & Events Center, Glen Allen, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://www.henricocenter.com/events-tickets/",
+    "notes": "Multi-day sports invitational likely to bring participating teams and families into the Richmond region."
+  },
+  {
+    "event_name": "Richmond All American Collectors Expo",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "location": "Greater Richmond Convention Center, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "medium",
+    "source_url": "https://www.humanitix.com/richmond-all-american-collectors-expo",
+    "notes": "Family-friendly collectibles event with vendors and activities; listing's descriptive dates say Jan. 8–11 while its ticket header says Jan. 8–10, so end date follows ticket header and should be rechecked."
+  },
+  {
+    "event_name": "Winter Camp 2027",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "location": "Chanco on the James, Surry County, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "low",
+    "confidence": "medium",
+    "source_url": "https://www.visithpg.com/events/",
+    "notes": "Youth weekend camp listing in the broader southside region; modest potential effect on family schedules."
+  },
+  {
+    "event_name": "Dinosaur Adventure",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-17",
+    "location": "Richmond Raceway Complex, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "high",
+    "confidence": "high",
+    "source_url": "https://www.richmondracewaycomplex.com/event-calendar/",
+    "notes": "Large family-focused indoor attraction with life-size animatronics and interactive activities; likely competing family outing and regional visitor draw."
+  },
+  {
+    "event_name": "Greenberg Train & Toy Show",
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-18",
+    "location": "Richmond Raceway Complex, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://www.richmondracewaycomplex.com/event-calendar/",
+    "notes": "Public train and toy show spanning the MLK holiday weekend; family and hobby-group draw."
+  },
+  {
+    "event_name": "Dave & Buster's Volley By the James",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-18",
+    "location": "Henrico Sports & Events Center, Glen Allen, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "high",
+    "confidence": "high",
+    "source_url": "https://www.henricocenter.com/events-tickets/",
+    "notes": "Multi-day volleyball tournament likely to attract teams, families, and support groups from outside the immediate area."
   },
   {
     "event_name": "Martin Luther King Jr. Day",
@@ -27,9 +104,86 @@
     "end_date": "2027-01-18",
     "location": "Regional / U.S. federal holiday",
     "distance_context": "primary_draw",
-    "expected_demand_effect": "low",
+    "expected_demand_effect": "medium",
     "confidence": "high",
     "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Federal holiday; possible school and employer schedule variation. Local school closure status not independently verified."
+    "notes": "Federal holiday; local school and employer schedules may vary."
+  },
+  {
+    "event_name": "Downtown Richmond Boat Show",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "location": "Greater Richmond Convention Center, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://www.downtownrichmondboatshow.com/",
+    "notes": "Three-day regional show with family admission options and interactive experience; could draw groups and compete for leisure time."
+  },
+  {
+    "event_name": "2027 Futsal RVA Mid-Atlantic Regional Championship",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "location": "Henrico Sports & Events Center, Glen Allen, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "high",
+    "confidence": "high",
+    "source_url": "https://www.henricocenter.com/events-tickets/",
+    "notes": "Regional multi-day sports championship; expect visiting athletes, families, and group travel."
+  },
+  {
+    "event_name": "Mid-Atlantic Pickleball Expo",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "location": "Richmond Raceway Complex, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://www.midatlanticpickleballexpo.com/About",
+    "notes": "Public expo with team tournament, demo courts, and vendors; group-oriented but likely a moderate local draw."
+  },
+  {
+    "event_name": "BrickUniverse LEGO Art Experience",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "location": "Richmond Raceway Complex, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "high",
+    "confidence": "high",
+    "source_url": "https://www.richmondracewaycomplex.com/event-calendar/",
+    "notes": "Family-focused LEGO exhibition with broad age appeal; likely a competing family outing."
+  },
+  {
+    "event_name": "Hopewell Kiwanis 15th Annual Wine Tasting Festival",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "location": "Beacon Theatre, Hopewell, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "medium",
+    "source_url": "https://myticketstobuy.com/index.php/event/2456",
+    "notes": "Community festival listing; likely adult-oriented and therefore a weaker family booking signal."
+  },
+  {
+    "event_name": "Tyrant Wrestling: McDonogh Duals & Open 2027",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "location": "Henrico Sports & Events Center, Glen Allen, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://www.henricocenter.com/events-tickets/",
+    "notes": "Two-day wrestling competition may bring teams and accompanying families to the region."
+  },
+  {
+    "event_name": "Totally Rad Vintage Fest",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "location": "Richmond Raceway Complex, Richmond, VA",
+    "distance_context": "primary_draw",
+    "expected_demand_effect": "medium",
+    "confidence": "high",
+    "source_url": "https://events.humanitix.com/totally-rad-vintage-fest-richmond-mycfjqzv",
+    "notes": "Two-day vintage festival encourages group attendance; likely a moderate local leisure draw."
   }
 ]
