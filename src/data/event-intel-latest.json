@@ -11,17 +11,6 @@
     "notes": "Official calendar shows winter break beginning Dec. 21, teacher workday Jan. 4, and students returning Jan. 5; family availability may be elevated through the holiday period."
   },
   {
-    "event_name": "Christmas Day",
-    "start_date": "2026-12-25",
-    "end_date": "2026-12-25",
-    "location": "Regional / U.S. federal holiday",
-    "distance_context": "primary_draw",
-    "expected_demand_effect": "medium",
-    "confidence": "high",
-    "source_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "notes": "Widely observed holiday; may shift family leisure demand and operating/staff availability. Individual venue hours may vary."
-  },
-  {
     "event_name": "New Year's Day",
     "start_date": "2027-01-01",
     "end_date": "2027-01-01",
@@ -185,5 +174,27 @@
     "confidence": "high",
     "source_url": "https://events.humanitix.com/totally-rad-vintage-fest-richmond-mycfjqzv",
     "notes": "Two-day vintage festival encourages group attendance; likely a moderate local leisure draw."
+  },
+  {
+    "event_name": "Virginia Fly Fishing & Wine Festival",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-09",
+    "location": "Meadow Event Park, Doswell",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "low",
+    "confidence": "high",
+    "source_url": "https://vaflyfishingfestival.com/",
+    "notes": "Annual regional indoor festival with some family and out-of-area draw; specialized audience and north-of-market location limit likely effect."
+  },
+  {
+    "event_name": "River City Classic Wheelchair Basketball Tournament",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "location": "Henrico Sports & Events Center, Glen Allen, VA",
+    "distance_context": "secondary_50mi",
+    "expected_demand_effect": "medium",
+    "confidence": "medium",
+    "source_url": "https://www.henricocenter.com/event/river-city-classic-wheelchair-basketball-tournament-presented-by-hourigan/293/",
+    "notes": "Tournament listing says adult and youth teams from across the East Coast; detailed schedule and attendance are not published."
   }
 ]
